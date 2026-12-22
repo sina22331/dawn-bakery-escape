@@ -1,0 +1,31 @@
+/* The Dawn Bakery — page shell. The game itself is one warm canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #2b1608; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(1100px 620px at 50% 18%, #6b3410 0%, #3a1d09 55%, #211004 100%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 3px #8a5a24;
+  cursor: pointer;
+  outline: none;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#game:focus-visible { box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 4px #ffcf7d; }
+#fallback {
+  position: absolute; inset: auto 24px 18px 24px; margin: 0;
+  color: #ffe9c4; text-align: center; font-size: 15px; pointer-events: none;
+}
+</style>
